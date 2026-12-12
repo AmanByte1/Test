@@ -1,0 +1,8 @@
+# secrets
+.env
+
+# generated / runtime artifacts
+part_b/cache.json
+part_c/orders.db
+__pycache__/
+*.pyc

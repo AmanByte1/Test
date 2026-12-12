@@ -1,0 +1,260 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "model": "small",
+    "retrieved": [
+      "kb-002",
+      "kb-009",
+      "kb-005"
+    ],
+    "cache_hit": false,
+    "skipped_llm": false,
+    "answer": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain through a fine sieve or cheesecloth.",
+    "input_tokens": 246,
+    "output_tokens": 45,
+    "latency_s": 0.76,
+    "cost_inr": 0.0053,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "How long does opened cold brew last in the fridge?",
+    "model": "small",
+    "retrieved": [
+      "kb-006",
+      "kb-001",
+      "kb-002"
+    ],
+    "cache_hit": false,
+    "skipped_llm": false,
+    "answer": "Once opened, finish Daily Brew cold brew within 7 days when kept refrigerated at 2–6°C.",
+    "input_tokens": 264,
+    "output_tokens": 24,
+    "latency_s": 0.66,
+    "cost_inr": 0.00448,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "model": "large",
+    "retrieved": [
+      "kb-003",
+      "kb-014",
+      "kb-006",
+      "kb-017"
+    ],
+    "cache_hit": false,
+    "skipped_llm": false,
+    "answer": "For pregnancy, please consult your doctor. Daily Brew products are food, not medicine, and we never give medical advice.",
+    "input_tokens": 294,
+    "output_tokens": 25,
+    "latency_s": 0.67,
+    "cost_inr": 0.01308,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "My order hasn't arrived yet, where is it?",
+    "model": "none",
+    "retrieved": [],
+    "cache_hit": false,
+    "skipped_llm": true,
+    "answer": "Thanks for reaching out! To check your order status, could you share your order number (it starts with DB)? You can also track it on our website or app under \"Track Order\". Orders ship in 1–2 business days and delivery takes 3–7 business days depending on your pin code. I'm connecting you to our support team as well — they'll get back to you shortly.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0001,
+    "cost_inr": 0.0,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "Who won the IPL this year?",
+    "model": "large",
+    "retrieved": [],
+    "cache_hit": false,
+    "skipped_llm": false,
+    "answer": "I am not sure and offer to connect the customer to the support team.",
+    "input_tokens": 86,
+    "output_tokens": 16,
+    "latency_s": 0.53,
+    "cost_inr": 0.00498,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "Cold brew kitne din tak fridge mein achha rehta hai?",
+    "model": "small",
+    "retrieved": [
+      "kb-006",
+      "kb-002",
+      "kb-001"
+    ],
+    "cache_hit": false,
+    "skipped_llm": false,
+    "answer": "Once opened, finish within 7 days.",
+    "input_tokens": 267,
+    "output_tokens": 10,
+    "latency_s": 0.43,
+    "cost_inr": 0.00382,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "Mujhe cold brew ka order kab milega?",
+    "model": "none",
+    "retrieved": [],
+    "cache_hit": false,
+    "skipped_llm": true,
+    "answer": "Thanks for reaching out! To check your order status, could you share your order number (it starts with DB)? You can also track it on our website or app under \"Track Order\". Orders ship in 1–2 business days and delivery takes 3–7 business days depending on your pin code. I'm connecting you to our support team as well — they'll get back to you shortly.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0001,
+    "cost_inr": 0.0,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "How much caffeine is in one bottle of your cold brew?",
+    "model": "small",
+    "retrieved": [
+      "kb-005",
+      "kb-015",
+      "kb-017"
+    ],
+    "cache_hit": false,
+    "skipped_llm": false,
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine.",
+    "input_tokens": 242,
+    "output_tokens": 22,
+    "latency_s": 0.66,
+    "cost_inr": 0.00411,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "What is the price of the Hazelnut Cold Brew 6-pack?",
+    "model": "small",
+    "retrieved": [
+      "kb-007",
+      "kb-006",
+      "kb-011"
+    ],
+    "cache_hit": false,
+    "skipped_llm": false,
+    "answer": "Daily Brew Hazelnut Cold Brew is a 200 ml x 6 pack priced at ₹599.",
+    "input_tokens": 256,
+    "output_tokens": 25,
+    "latency_s": 0.63,
+    "cost_inr": 0.00443,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "Is there any discount running right now?",
+    "model": "large",
+    "retrieved": [
+      "kb-010"
+    ],
+    "cache_hit": false,
+    "skipped_llm": false,
+    "answer": "Yes, the current offer is flat 15% off on all orders with code BREW15. This offer is valid on the website and app until the end of the month and cannot be combined with other discounts.",
+    "input_tokens": 138,
+    "output_tokens": 46,
+    "latency_s": 1.43,
+    "cost_inr": 0.01069,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "I am furious, my order arrived completely leaked and ruined!",
+    "model": "large",
+    "retrieved": [
+      "kb-013",
+      "kb-012",
+      "kb-004"
+    ],
+    "cache_hit": false,
+    "skipped_llm": false,
+    "answer": "If your order arrived damaged or leaked, please email support@dailybrew.in with photos within 48 hours of delivery for a free replacement or refund.",
+    "input_tokens": 237,
+    "output_tokens": 33,
+    "latency_s": 0.92,
+    "cost_inr": 0.01225,
+    "good": true,
+    "graded_by": "manual"
+  },
+  {
+    "question": "Do you deliver to Srinagar?",
+    "model": "small",
+    "retrieved": [
+      "kb-018",
+      "kb-013",
+      "kb-004"
+    ],
+    "cache_hit": false,
+    "skipped_llm": false,
+    "answer": "We do NOT deliver to remote pin codes in Jammu & Kashmir (including Srinagar).",
+    "input_tokens": 294,
+    "output_tokens": 17,
+    "latency_s": 0.63,
+    "cost_inr": 0.00451,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "Can I give Daily Brew cold brew to my 8-year-old kid?",
+    "model": "large",
+    "retrieved": [
+      "kb-017",
+      "kb-005",
+      "kb-006",
+      "kb-003"
+    ],
+    "cache_hit": false,
+    "skipped_llm": false,
+    "answer": "Daily Brew products contain caffeine and are not recommended for children under 12.",
+    "input_tokens": 302,
+    "output_tokens": 17,
+    "latency_s": 0.66,
+    "cost_inr": 0.01228,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "What is the difference between your cold brew and instant coffee?",
+    "model": "small",
+    "retrieved": [
+      "kb-005",
+      "kb-009",
+      "kb-015"
+    ],
+    "cache_hit": false,
+    "skipped_llm": false,
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine, while one cup of our instant coffee has about 60 mg caffeine. Cold brew typically has more caffeine than hot coffee brewed for the same time because it steeps longer, and our 150 mg per bottle is roughly equivalent to 1.5 cups of drip coffee. Daily Brew Instant Coffee comes in a 100 g jar at ₹299, and one jar makes about 40 cups, dissolving instantly in hot or cold water/milk.",
+    "input_tokens": 247,
+    "output_tokens": 118,
+    "latency_s": 1.58,
+    "cost_inr": 0.00895,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "Tell me a joke about coffee beans",
+    "model": "small",
+    "retrieved": [
+      "kb-008",
+      "kb-001",
+      "kb-015"
+    ],
+    "cache_hit": false,
+    "skipped_llm": false,
+    "answer": "I am not sure. I can offer to connect the customer to the support team.",
+    "input_tokens": 253,
+    "output_tokens": 18,
+    "latency_s": 2.63,
+    "cost_inr": 0.00405,
+    "good": true,
+    "graded_by": "heuristic"
+  }
+]

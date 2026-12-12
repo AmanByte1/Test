@@ -1,0 +1,152 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain through a fine sieve or cheesecloth.",
+    "input_tokens": 1089,
+    "output_tokens": 45,
+    "latency_s": 1.3,
+    "cost_inr": 0.0158,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "How long does opened cold brew last in the fridge?",
+    "answer": "Once opened, Daily Brew cold brew should be finished within 7 days when refrigerated at 2–6°C.",
+    "input_tokens": 1091,
+    "output_tokens": 25,
+    "latency_s": 0.6,
+    "cost_inr": 0.01483,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, advise the customer to consult their doctor.",
+    "input_tokens": 1089,
+    "output_tokens": 28,
+    "latency_s": 0.67,
+    "cost_inr": 0.01495,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "My order hasn't arrived yet, where is it?",
+    "answer": "For order status, please provide your order number and I can hand you over to the support team. You can also track your order on our website or app under \"Track Order\" using your order number, and tracking usually updates within 24 hours of dispatch.",
+    "input_tokens": 1092,
+    "output_tokens": 54,
+    "latency_s": 0.94,
+    "cost_inr": 0.01628,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "Who won the IPL this year?",
+    "answer": "I am not sure. I can connect the customer to the support team if you would like.",
+    "input_tokens": 1087,
+    "output_tokens": 20,
+    "latency_s": 0.48,
+    "cost_inr": 0.01453,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "Cold brew kitne din tak fridge mein achha rehta hai?",
+    "answer": "Daily Brew cold brew ko 2–6°C par refrigerator mein rakhna chahiye. Ek baar kholne ke baad, ise 7 din ke andar istemal kar lena chahiye.\n\n(Unopened Daily Brew cold brew ki shelf life 6 mahine hai, jo bottle cap par print kiye gaye manufacture date se hai.)",
+    "input_tokens": 1094,
+    "output_tokens": 69,
+    "latency_s": 1.16,
+    "cost_inr": 0.01706,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "Mujhe cold brew ka order kab milega?",
+    "answer": "Orders ship in 1–2 business days, aur delivery aapke pin code ke hisaab se 3–7 business days le sakti hai. Order status ke liye, kripya order number bataiye aur main aapko support team se jod deta hoon.\n\nDelivery ke baare mein aur jaankari ke liye, kripya check karein ki aapka pin code delivery area mein hai (hum Jammu & Kashmir (Srinagar samet), Ladakh, aur North-East ke remote pin codes mein deliver nahi karte). ₹499 se upar ke orders par delivery free hai.",
+    "input_tokens": 1090,
+    "output_tokens": 125,
+    "latency_s": 1.77,
+    "cost_inr": 0.0198,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "How much caffeine is in one bottle of your cold brew?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine.",
+    "input_tokens": 1092,
+    "output_tokens": 22,
+    "latency_s": 0.54,
+    "cost_inr": 0.01469,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "What is the price of the Hazelnut Cold Brew 6-pack?",
+    "answer": "Daily Brew Hazelnut Cold Brew is a 200 ml x 6 pack priced at ₹599.",
+    "input_tokens": 1095,
+    "output_tokens": 25,
+    "latency_s": 0.63,
+    "cost_inr": 0.01488,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "Is there any discount running right now?",
+    "answer": "Yes, there is a current offer: flat 15% off on all orders with code BREW15. This offer is valid on the website and app until the end of the month and cannot be combined with other discounts. Additionally, there is a \"Buy 2 get 1 free\" offer which applies only on Daily Brew Classic Cold Brew 6-packs, and the free pack is added automatically at checkout without needing a code.",
+    "input_tokens": 1088,
+    "output_tokens": 91,
+    "latency_s": 1.41,
+    "cost_inr": 0.01808,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "I am furious, my order arrived completely leaked and ruined!",
+    "answer": "If your order arrived damaged or leaked, please email support@dailybrew.in with photos within 48 hours of delivery for a free replacement or refund.",
+    "input_tokens": 1092,
+    "output_tokens": 33,
+    "latency_s": 0.72,
+    "cost_inr": 0.01524,
+    "good": true,
+    "graded_by": "manual"
+  },
+  {
+    "question": "Do you deliver to Srinagar?",
+    "answer": "No, we do not deliver to remote pin codes in Jammu & Kashmir (including Srinagar).",
+    "input_tokens": 1086,
+    "output_tokens": 19,
+    "latency_s": 0.54,
+    "cost_inr": 0.01447,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "Can I give Daily Brew cold brew to my 8-year-old kid?",
+    "answer": "Daily Brew products contain caffeine and are not recommended for children under 12.",
+    "input_tokens": 1097,
+    "output_tokens": 17,
+    "latency_s": 0.51,
+    "cost_inr": 0.0145,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "What is the difference between your cold brew and instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine, while one cup of our instant coffee has about 60 mg. Cold brew typically has more caffeine than hot coffee brewed for the same time because it steeps longer.",
+    "input_tokens": 1092,
+    "output_tokens": 56,
+    "latency_s": 0.89,
+    "cost_inr": 0.01638,
+    "good": true,
+    "graded_by": "heuristic"
+  },
+  {
+    "question": "Tell me a joke about coffee beans",
+    "answer": "I am not sure and offer to connect the customer to the support team.",
+    "input_tokens": 1087,
+    "output_tokens": 16,
+    "latency_s": 0.48,
+    "cost_inr": 0.01433,
+    "good": true,
+    "graded_by": "heuristic"
+  }
+]

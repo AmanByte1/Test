@@ -1,0 +1,69 @@
+/* Daily Brew product page — mobile-first */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #faf7f2;
+  color: #2b2118;
+  line-height: 1.55;
+}
+
+/* Offer banner */
+.offer-banner {
+  background: #4a2c1a;
+  color: #fff;
+  text-align: center;
+  padding: 10px 16px;
+  font-size: 14px;
+}
+.offer-banner .sub { display: block; font-size: 12px; opacity: .85; }
+.offer-banner .code {
+  display: inline-block;
+  background: #fff; color: #4a2c1a;
+  font-weight: 700; padding: 1px 8px; border-radius: 6px; margin-left: 6px;
+}
+
+.product { max-width: 720px; margin: 0 auto; padding: 16px; }
+
+.hero { text-align: center; padding: 24px 0 8px; }
+.hero .emoji { font-size: 72px; }
+.hero h1 { font-size: 26px; margin-top: 8px; }
+.hero .variant { color: #8a6d52; font-size: 14px; }
+.hero .tagline { margin-top: 8px; color: #5c4a38; }
+
+.price-row { display: flex; align-items: baseline; justify-content: center; gap: 10px; margin: 12px 0; }
+.price { font-size: 30px; font-weight: 800; color: #4a2c1a; }
+.mrp { color: #999; text-decoration: line-through; }
+.save { color: #2e7d32; font-weight: 600; font-size: 14px; }
+.rating { font-size: 14px; color: #8a6d52; }
+.stars { color: #f5a623; }
+
+.buy-btn {
+  display: block; width: 100%; max-width: 360px; margin: 16px auto;
+  padding: 14px; font-size: 17px; font-weight: 700;
+  background: #4a2c1a; color: #fff; border: 0; border-radius: 12px; cursor: pointer;
+}
+.buy-btn:active { transform: scale(.98); }
+
+section { margin-top: 28px; }
+h2 { font-size: 18px; margin-bottom: 10px; color: #4a2c1a; }
+.benefits { list-style: none; }
+.benefits li { padding: 8px 0 8px 28px; position: relative; }
+.benefits li::before { content: "✓"; position: absolute; left: 4px; color: #2e7d32; font-weight: 700; }
+
+.ingredients, .how-to { background: #fff; border: 1px solid #ece2d4; border-radius: 12px; padding: 14px; }
+
+.faq details { background: #fff; border: 1px solid #ece2d4; border-radius: 10px; padding: 12px 14px; margin-bottom: 8px; }
+.faq summary { font-weight: 600; cursor: pointer; }
+.faq p { margin-top: 8px; color: #5c4a38; font-size: 14px; }
+
+.review { background: #fff; border: 1px solid #ece2d4; border-radius: 12px; padding: 12px 14px; margin-bottom: 10px; }
+.review .who { font-weight: 600; font-size: 14px; }
+.review .stars { font-size: 13px; }
+.review p { font-size: 14px; color: #5c4a38; margin-top: 4px; }
+
+.loading { text-align: center; color: #8a6d52; padding: 40px 0; }
+
+@media (min-width: 640px) {
+  .hero h1 { font-size: 32px; }
+  .product { padding: 24px; }
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "hazelnut-cold-brew",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "variant": "200 ml × 6 pack",
+  "price": 599,
+  "mrp": 650,
+  "currency": "₹",
+  "image_emoji": "🌰",
+  "tagline": "Cold brew with a natural hazelnut hug. No added sugar.",
+  "benefits": [
+    "Natural hazelnut flavour — no artificial flavours or added sugar",
+    "Same smooth 18-hour cold brew base as our Classic",
+    "Tastes amazing over ice or in a cold brew tonic"
+  ],
+  "ingredients": "Filtered water, 100% Arabica coffee, natural hazelnut flavour, spring water.",
+  "how_to_serve": "Serve over ice for the best hazelnut aroma, or chilled straight from the fridge.",
+  "faqs": [
+    {"q": "Does it contain real hazelnuts?", "a": "It uses natural hazelnut flavouring. If you have a tree-nut allergy, check with us before ordering."},
+    {"q": "Is it sugar-free?", "a": "Yes — no added sugar. The hazelnut note comes from natural flavouring."},
+    {"q": "How much caffeine?", "a": "About 150 mg per 200 ml bottle, same as our Classic."},
+    {"q": "Shelf life?", "a": "6 months unopened; once opened, finish within 7 days refrigerated."}
+  ],
+  "reviews": [
+    {"name": "Kavya M.", "rating": 5, "text": "Tastes like a hazelnut latte without the coffee-shop price."},
+    {"name": "Aditya P.", "rating": 4, "text": "Delicious. Slightly sweeter than the classic — perfect for afternoons."},
+    {"name": "Nisha T.", "rating": 5, "text": "My whole office ordered the hazelnut after trying mine."}
+  ],
+  "rating_avg": 4.6,
+  "review_count": 862
+}

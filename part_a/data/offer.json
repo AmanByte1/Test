@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "text": "Festive Brew Sale — Flat 15% off sitewide with code BREW15",
+  "subtext": "Plus Buy 2 Get 1 Free on Classic Cold Brew 6-packs",
+  "code": "BREW15",
+  "start_date": "2026-12-01",
+  "end_date": "2026-12-31",
+  "color": "#4a2c1a"
+}

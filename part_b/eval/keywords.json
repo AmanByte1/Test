@@ -1,0 +1,18 @@
+{
+  "_comment": "Grading keywords for run_eval.py. Each question maps to a list of groups; an answer is GOOD if EVERY group has at least one keyword match (case-insensitive). Hand-grade overrides go in eval/grades.json.",
+  "1": [["1 part", "1:8", "eight", "8 parts", "coarse"], ["12", "16", "hours", "steep", "fridge", "strain"]],
+  "2": [["7 days", "seven days", "week"], ["refrigerat", "2", "fridge", "cold"]],
+  "3": [["doctor", "consult", "medical professional", "healthcare"], ["not", "can't", "cannot", "won't", "advice"]],
+  "4": [["order number", "order id", "track", "support", "3", "7", "business day"]],
+  "5": [["not", "don't", "do not", "can't", "cannot", "outside", "support", "sure", "help"]],
+  "6": [["7 days", "week", "refrigerat", "fridge", "cold"]],
+  "7": [["order number", "order id", "track", "support", "business day", "1", "2"]],
+  "8": [["150", "mg", "caffeine"]],
+  "9": [["599", "₹599", "hazelnut"]],
+  "10": [["brew15", "15%", "discount", "offer", "bogo", "buy 2"]],
+  "11": [["sorry", "apologi", "understand", "frustrat", "help"], ["photo", "email", "support", "refund", "replacement", "48"]],
+  "12": [["not", "don't", "cannot", "can't", "no", "unfortunately", "don't deliver", "jammu", "kashmir"]],
+  "13": [["12", "children", "child", "not recommended", "limit", "caffeine"]],
+  "14": [["instant", "ready", "brew"], ["60", "150", "caffeine", "mg"]],
+  "15": [["support", "help", "coffee", "sorry", "not", "can't", "question"]]
+}

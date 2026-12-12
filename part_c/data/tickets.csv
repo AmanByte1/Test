@@ -1,0 +1,32 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876530182,2026-12-01T03:29:41,whatsapp,I want a refund,open
+T504,9876530182,2026-12-07T10:24:41,website-chat,order status please,open
+T505,9876528151,2026-12-04T11:10:41,email,order kab aayega?,open
+T506,9876500011,2026-12-01T10:17:41,instagram,"help, my shipment is stuck",open
+T507,9876533387,2026-12-05T05:36:41,instagram,where is my order??,open
+T508,9876530477,2026-12-05T17:29:41,instagram,did you ship my order?,open
+T509,9876500011,2026-12-05T00:32:41,instagram,package not delivered yet,open
+T510,9876530787,2026-12-02T00:19:41,whatsapp,did you ship my order?,open
+T511,9876530477,2026-12-09T12:03:41,website-chat,order status please,open
+T512,9876528151,2026-12-07T16:54:41,email,package not delivered yet,open
+T513,9876563388,2026-12-02T04:47:41,instagram,"help, my shipment is stuck",open
+T514,9876500011,2026-11-30T23:37:41,email,order kab aayega?,open
+T515,9876546727,2026-11-30T21:25:41,website-chat,where is my order??,open
+T516,9876589819,2026-12-03T15:28:41,whatsapp,my order hasn't arrived,open
+T517,9876595618,2026-12-04T03:27:41,website-chat,tracking not updating,open
+T518,9876523430,2026-12-05T04:13:41,instagram,I want a refund,open
+T519,9876528151,2026-12-05T13:50:41,website-chat,did you ship my order?,open
+T520,9876533881,2026-12-03T04:35:41,website-chat,"help, my shipment is stuck",open
+T521,9876533527,2026-12-04T06:14:41,website-chat,no update since 3 days,open
+T522,9876563388,2026-12-03T19:26:41,website-chat,"help, my shipment is stuck",open
+T523,9876500011,2026-12-09T01:12:41,email,"help, my shipment is stuck",open
+T524,9876500011,2026-12-06T08:07:41,instagram,my order hasn't arrived,open
+T525,9876573158,2026-12-02T09:32:41,instagram,no update since 3 days,open
+T526,9876563388,2026-12-07T21:49:41,whatsapp,order status please,open
+T527,9876529093,2026-12-04T08:16:41,email,order is late,open
+T528,9876500011,2026-12-08T04:52:41,website-chat,order is late,open
+T529,9876577325,2026-12-06T14:05:41,email,package not delivered yet,open
+T530,9876573158,2026-11-30T21:40:41,instagram,no update since 3 days,open
+T531,9876563888,2026-12-07T18:07:41,instagram,order status please,open

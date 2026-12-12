@@ -1,0 +1,30 @@
+{
+  "slug": "classic-cold-brew",
+  "name": "Daily Brew Classic Cold Brew",
+  "variant": "200 ml × 6 pack",
+  "price": 540,
+  "mrp": 600,
+  "currency": "₹",
+  "image_emoji": "🧊",
+  "tagline": "Slow-steeped for 18 hours. Zero bitterness, all smooth.",
+  "benefits": [
+    "18-hour slow steep for a naturally sweet, smooth taste",
+    "150 mg caffeine per bottle — clean energy without the jitters",
+    "Ready to drink — no brewing, no mess, just pour and enjoy"
+  ],
+  "ingredients": "Filtered water, 100% Arabica coffee (single-origin Chikmagalur), natural spring water.",
+  "how_to_serve": "Serve chilled straight from the fridge, or pour over ice. Tastes great black or with a splash of milk.",
+  "faqs": [
+    {"q": "How much caffeine is in one bottle?", "a": "About 150 mg per 200 ml bottle — roughly 1.5 cups of drip coffee."},
+    {"q": "Do I need to refrigerate it?", "a": "Yes — keep it at 2–6°C. Once opened, finish within 7 days."},
+    {"q": "Is it vegan / gluten-free?", "a": "Yes. Just coffee and water — nothing else added."},
+    {"q": "How long does an unopened pack last?", "a": "6 months from the manufacture date printed on the bottle cap."}
+  ],
+  "reviews": [
+    {"name": "Asha R.", "rating": 5, "text": "Finally a cold brew that isn't bitter. I drink one every morning."},
+    {"name": "Rohit K.", "rating": 5, "text": "Great for office — no brewing needed. The 6-pack lasts me a week."},
+    {"name": "Meera S.", "rating": 4, "text": "Love the taste. Wish the bottles were slightly bigger!"}
+  ],
+  "rating_avg": 4.7,
+  "review_count": 1284
+}
